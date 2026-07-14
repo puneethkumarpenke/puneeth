@@ -8,7 +8,7 @@
 }
 
 .error-message {
-  color: #dc3545;
+  color: red;
   font-family: "Roboto";
   font-size: 14px;
 }
