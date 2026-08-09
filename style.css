@@ -3,8 +3,8 @@
 .form-heading {
   font-family: "Roboto";
   font-size: 36px;
-  padding-top: 40px;
-  padding-bottom: 20px;
+  padding-top: 42px;
+  padding-bottom: 19px;
 }
 
 .error-message {
@@ -15,6 +15,6 @@
 
 .gender-field-heading {
   color: green;
-  font-size: 19px;
-  margin-bottom: 13px;
+  font-size: 20px;
+  margin-bottom: 11px;
 }
